@@ -1,0 +1,4 @@
+# Compiled output: never commit it, the build makes it again in a second.
+out/
+*.class
+target/
